@@ -1,0 +1,98 @@
+/* Contenedor general */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #ffe6f0; /* fondo rosita pastel */
+  min-height: 100vh;
+}
+
+/* Logo si usás */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #f48fb1aa); /* rosado bonito */
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #f06292aa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Caja tipo tarjeta */
+.card {
+  background: white;
+  padding: 2em;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: auto;
+}
+
+/* Texto informativo */
+.read-the-docs {
+  color: #888;
+}
+
+/* Títulos lindos */
+h1, h2, h3 {
+  color: #e91e63;
+}
+
+/* Botones rosados */
+button {
+  background-color: #f06292;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #ec407a;
+}
+
+/* Input cute */
+input {
+  padding: 10px;
+  border: 2px solid #f48fb1;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  max-width: 300px;
+  margin: 10px 0;
+}
+
+/* Lista linda */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 300px;
+  margin: auto;
+  text-align: left;
+}
+
+ul li {
+  padding: 8px;
+  border-bottom: 1px solid #f8bbd0;
+}
